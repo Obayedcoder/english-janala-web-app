@@ -74,7 +74,7 @@ const displayCard = (words)=>{
         
         cardContainer.innerHTML = `
             <div class="text-center text-red-500 font-bold p-5 md:col-span-9">
-                <p>❌ No word found!</p>
+                <p>⚠️Sorry for inconvenience! Lesson will be available soon! </p>
                 
             </div>
         `;
